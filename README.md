@@ -12,7 +12,7 @@ My interests lie in full-stack engineering, AI-powered applications, and develop
 
 **Planet Story Explorer** — AI-powered geospatial exploration of 35,000+ Planet Stories, featuring interactive maps, advanced search, and conversational AI.
 
-**LeagueComp** — Open-source League of Legends desktop companion with real-time champion-select integration and draft analysis.
+**LeagueComp** — League of Legends desktop companion with real-time champion-select integration and draft analysis.
 
 **DireConnect** — Full-stack business management and communication campaign platform.
 
